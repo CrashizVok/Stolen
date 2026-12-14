@@ -60,7 +60,7 @@ public class Main {
         System.out.println("4) Egyedi nevek száma: "+ nevek.size());
         int randomIndex = new Random().nextInt(nevek.size());
         int i = 0;
-        for () // get random choice and write --> 
+        for () // get random choice and write -->
 
     }
 
